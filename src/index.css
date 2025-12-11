@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  background-color: black;
+  cursor: url(https://img.icons8.com/arcade/40/cursor.png), auto;
+}
+@keyframes fall {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(100vh);
+  }
+}
+
+.animate-fall {
+  animation: fall linear infinite;
+}
+@media only screen and (max-width: 320px) {
+  .bn {
+    width: 40px !important;
+  }
+}
+/* ===== Custom Scrollbar (Webkit Browsers) ===== */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0c11; /* خلفية غامقة زي الموقع */
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #7b4bff, #b18dff);
+  border-radius: 10px;
+  box-shadow: 0 0 10px #7b4bff66;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #8f5dff, #c8aaff);
+  box-shadow: 0 0 15px #b18dffaa;
+}
